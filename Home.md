@@ -1,3 +1,3 @@
 Welcome to the Quickstart wiki!
 
-[ JSON Payload ]
+[Webhook JSON Payload]
